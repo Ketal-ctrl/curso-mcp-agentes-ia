@@ -1,0 +1,22 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+
+# Archivos de entorno y credenciales locales
+.env
+.env.local
+
+# Archivos subidos dinámicamente por el API REST de proyectos
+aprender-node/uploads/images/*
+!aprender-node/uploads/images/default.png
+
+# Archivos de compilación y ejecutables temporales
+dist/
+build/
+*.log
+
+# Archivos del sistema operativo y configuración personal del editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
