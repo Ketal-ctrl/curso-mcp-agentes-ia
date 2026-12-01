@@ -233,3 +233,14 @@ dist/
 | **`SyntaxError: Cannot use import statement outside a module`** | Missing ESM flag in `package.json`. | Add `"type": "module"` to `package.json`. |
 | **Server disconnects immediately** | `console.log()` interfering with STDIO JSON-RPC stream. | Remove arbitrary `console.log()` statements and use SDK logging. |
 | **API Connection Failed** | Express backend or MongoDB local service is offline. | Ensure MongoDB and `aprender-node` (port 3977) are running. |
+
+
+---
+
+## 📜 Disclaimer & Acknowledgments
+
+- **Educational Purpose:** This repository is an educational guide and reference implementation created for learning how to build and integrate Model Context Protocol (MCP) servers. All code samples and integration guides are provided "as-is" for demonstration and testing purposes.
+- **Third-Party Tools & SDKs:** `@modelcontextprotocol/inspector` and `@modelcontextprotocol/sdk` are official tools maintained by the **Model Context Protocol (Anthropic)** team under the **MIT License**. Other external APIs and packages (Open-Meteo, Express, Mongoose, etc.) belong to their respective authors and are used here under open-source terms.
+```
+
+---
