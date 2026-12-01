@@ -24,6 +24,7 @@ A comprehensive collection of custom **Model Context Protocol (MCP)** servers bu
   - [Docker MCP Gateway (SSE Transport)](#docker-mcp-gateway-sse-transport)
 - [Git & Security (.gitignore)](#git--security-gitignore)
 - [Troubleshooting](#troubleshooting)
+- [Disclaimer & Acknowledgments](#-disclaimer--acknowledgments)
 
 ---
 
@@ -241,6 +242,3 @@ dist/
 
 - **Educational Purpose:** This repository is an educational guide and reference implementation created for learning how to build and integrate Model Context Protocol (MCP) servers. All code samples and integration guides are provided "as-is" for demonstration and testing purposes.
 - **Third-Party Tools & SDKs:** `@modelcontextprotocol/inspector` and `@modelcontextprotocol/sdk` are official tools maintained by the **Model Context Protocol (Anthropic)** team under the **MIT License**. Other external APIs and packages (Open-Meteo, Express, Mongoose, etc.) belong to their respective authors and are used here under open-source terms.
-```
-
----
